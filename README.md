@@ -2,6 +2,8 @@
 
 Equipment booking for a network of community makerspaces: members reserve tools without double bookings, and no space can ever see another space's data. Rails 8 GraphQL API with a typed React client.
 
+**Live demo:** [equipment-bookings-web.onrender.com](https://equipment-bookings-web.onrender.com): click **Try the demo** and pick a person. It runs on a free tier, so the first load after a quiet spell may take a minute while the server wakes up. Demo data resets on restart.
+
 **Run it:** `bin/dev` starts everything locally in one command. Deploy steps are in [DEPLOY.md](DEPLOY.md).
 
 [![CI](https://github.com/Nawfaldev19/multitenant-graphql-bookings/actions/workflows/ci.yml/badge.svg)](https://github.com/Nawfaldev19/multitenant-graphql-bookings/actions/workflows/ci.yml)
@@ -151,7 +153,7 @@ This is a portfolio demo, not a product.
 
 ## Project status
 
-Complete as a portfolio demo (v1.1.0, see the [changelog](CHANGELOG.md)). Not deployed yet; run it locally with the quick start above. A free Render setup is ready in [DEPLOY.md](DEPLOY.md).
+Complete as a portfolio demo (v1.1.0, see the [changelog](CHANGELOG.md)). Live on Render's free tier (see the live demo link above); run it locally with the quick start above. The Render setup is in [DEPLOY.md](DEPLOY.md).
 
 <details>
 <summary>Recapturing the screenshot</summary>
