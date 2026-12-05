@@ -149,7 +149,7 @@ This is a portfolio demo, not a product.
 - **Cursor pagination is offset-based** under the hood. Fine at this scale; keyset pagination is the fix for large tables ([ADR-005](docs/DECISIONS.md#adr-005-offset-backed-cursors)).
 - **By default all writes are serialized by SQLite.** On PostgreSQL the same code takes per-row locks instead, and CI tests that. Next: row-level security under the default scope.
 - **No real-time updates.** Another member's booking appears after a refresh or the next query.
-- **The Docker setup runs in development mode** and has not been tested on the machine this was built on.
+- **The Docker setup runs in development mode.** Next: a production image like the one the Render deploy uses.
 
 ## Project status
 
