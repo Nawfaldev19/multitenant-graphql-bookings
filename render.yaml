@@ -18,12 +18,12 @@ services:
         value: 3.3.11
       - key: LOG_LEVEL
         value: info
-      # Signs the bearer tokens. Generate: ruby -rsecurerandom -e 'puts SecureRandom.hex(64)'
+      # Signs the bearer tokens. Render generates a random value on first deploy.
       - key: SECRET_KEY_BASE
-        sync: false
-      # The static site's URL, set after the site exists (see DEPLOY.md).
+        generateValue: true
+      # The static site's origin (no trailing slash). Change it if Render renames the site.
       - key: CORS_ALLOWED_ORIGINS
-        sync: false
+        value: https://equipment-bookings-web.onrender.com
 
   - type: web
     name: equipment-bookings-web
