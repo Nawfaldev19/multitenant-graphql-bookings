@@ -2,7 +2,7 @@
 
 Equipment booking for a network of community makerspaces: members reserve tools without double bookings, and no space can ever see another space's data. Rails 8 GraphQL API with a typed React client.
 
-**Live demo:** TODO: add the URL after deploying (steps in [DEPLOY.md](DEPLOY.md)). Until then, `bin/dev` runs it locally in one command.
+**Run it:** `bin/dev` starts everything locally in one command. Deploy steps are in [DEPLOY.md](DEPLOY.md).
 
 [![CI](https://github.com/Nawfaldev19/multitenant-graphql-bookings/actions/workflows/ci.yml/badge.svg)](https://github.com/Nawfaldev19/multitenant-graphql-bookings/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
